@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <style>
+      .font-main { font-family: 'Ubuntu Sans', 'Inter', 'Roboto', 'DejaVu Sans', Arial, sans-serif; }
+      .title { font-size: 27px; font-weight: 700; fill: #0F172A; letter-spacing: 0.4px; }
+      .subtitle { font-size: 16.5px; font-weight: 400; fill: #475569; }
+      .card-title { font-size: 15.5px; font-weight: 700; letter-spacing: 0.25px; }
+      .tag-text { font-size: 13.5px; font-weight: 600; }
+      .bullet-text { font-size: 15px; font-weight: 400; fill: #1E293B; }
+      .arrow-label { font-size: 13.5px; font-weight: 600; fill: #334155; }
+      .return-label { font-size: 13.5px; font-weight: 600; fill: #2563EB; }
+      .container-title { font-size: 16px; font-weight: 700; fill: #0F172A; letter-spacing: 0.3px; }
+      .container-subtitle { font-size: 13.5px; font-weight: 600; fill: #475569; letter-spacing: 0.4px; }
+      .variant-title { font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .variant-bullet { font-size: 15px; font-weight: 400; fill: #1E293B; }
+    </style>
+
+    <!-- Exact rounded-corner clip paths for clean header bands & top accent bars -->
+    <clipPath id="clip-card-1">
+      <rect x="176" y="138" width="736" height="196" rx="12"/>
+    </clipPath>
+    <clipPath id="clip-card-2">
+      <rect x="176" y="400" width="736" height="196" rx="12"/>
+    </clipPath>
+    <clipPath id="clip-card-3">
+      <rect x="176" y="662" width="736" height="196" rx="12"/>
+    </clipPath>
+    <clipPath id="clip-block-a">
+      <rect x="1002" y="242" width="516" height="278" rx="10"/>
+    </clipPath>
+    <clipPath id="clip-block-b">
+      <rect x="1002" y="550" width="516" height="278" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Pure White Background -->
+  <rect x="0" y="0" width="1600" height="900" fill="#FFFFFF"/>
+
+  <!-- ==================== 1. HEADER ==================== -->
+  <g class="font-main">
+    <text x="800" y="58" text-anchor="middle" class="title">АРХИТЕКТУРА ИИ-КОНВЕЙЕРА (PIPELINE) ПРИЛОЖЕНИЯ</text>
+    <text x="800" y="88" text-anchor="middle" class="subtitle">3-уровневая структура: от пользовательской идеи до готового видеоролика</text>
+    <line x1="56" y1="110" x2="1544" y2="110" stroke="#E2E8F0" stroke-width="1.5"/>
+  </g>
+
+  <!-- ==================== 2. LEFT PART: RETURN ARROW ==================== -->
+  <g class="font-main">
+    <!-- Dashed return path from Layer 3 (left edge) up to Layer 1 (left edge) -->
+    <path d="M 176 760 L 126 760 Q 114 760 114 748 L 114 248 Q 114 236 126 236 L 166 236"
+          fill="none" stroke="#2563EB" stroke-width="2.2" stroke-dasharray="7 5" stroke-linecap="round"/>
+    <!-- Arrowhead pointing right into Layer 1 -->
+    <polygon points="176,236 163,229.5 163,242.5" fill="#2563EB"/>
+
+    <!-- Rotated return arrow label -->
+    <text x="88" y="498" text-anchor="middle" transform="rotate(-90 88 498)" class="return-label">
+      3. Возврат готового видеофайла (MP4) пользователю
+    </text>
+  </g>
+
+  <!-- ==================== 2. LEFT PART: 3-TIER PIPELINE ==================== -->
+
+  <!-- CARD 1: LAYER 1 (FRONTEND - BLUE) -->
+  <g class="font-main">
+    <!-- Clipped fill & header -->
+    <g clip-path="url(#clip-card-1)">
+      <rect x="176" y="138" width="736" height="196" fill="#FFFFFF"/>
+      <rect x="176" y="138" width="736" height="52" fill="#EFF6FF"/>
+      <line x1="176" y1="190" x2="912" y2="190" stroke="#DBEAFE" stroke-width="1.5"/>
+    </g>
+    <!-- Crisp outer border -->
+    <rect x="176" y="138" width="736" height="196" rx="12" fill="none" stroke="#93C5FD" stroke-width="2"/>
+
+    <!-- Left accent bar inside header -->
+    <rect x="196" y="152" width="4" height="24" rx="2" fill="#2563EB"/>
+    <!-- Flat UI window icon -->
+    <g transform="translate(212, 154)" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="2" width="18" height="15" rx="2.5"/>
+      <line x1="1" y1="7" x2="19" y2="7"/>
+      <circle cx="4.5" cy="4.5" r="0.6" fill="#2563EB"/>
+      <circle cx="7.5" cy="4.5" r="0.6" fill="#2563EB"/>
+    </g>
+    <!-- Card 1 Title -->
+    <text x="242" y="170" class="card-title" fill="#1D4ED8">СЛОЙ 1: ПОЛЬЗОВАТЕЛЬСКИЙ ИНТЕРФЕЙС (FRONTEND)</text>
+
+    <!-- Tag pill -->
+    <rect x="200" y="204" width="208" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+    <text x="304" y="223" text-anchor="middle" class="tag-text" fill="#2563EB">Python / Streamlit / Gradio</text>
+
+    <!-- Bullets -->
+    <circle cx="206" cy="256" r="3.5" fill="#2563EB"/>
+    <text x="220" y="261" class="bullet-text">Ввод идеи фильма на русском языке</text>
+
+    <circle cx="206" cy="284" r="3.5" fill="#2563EB"/>
+    <text x="220" y="289" class="bullet-text">Настройка параметров (стиль, хронометраж)</text>
+
+    <circle cx="206" cy="312" r="3.5" fill="#2563EB"/>
+    <text x="220" y="317" class="bullet-text">Плеер для просмотра и скачивания MP4</text>
+  </g>
+
+  <!-- ARROW 1 -> 2 -->
+  <g class="font-main">
+    <line x1="544" y1="334" x2="544" y2="390" stroke="#475569" stroke-width="2.2"/>
+    <polygon points="544,400 537.5,387 550.5,387" fill="#475569"/>
+    <!-- Label pill centered horizontally & vertically on arrow shaft (y=334..387, mid=360.5) -->
+    <rect x="450" y="347.5" width="188" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="544" y="365" text-anchor="middle" class="arrow-label">1. Запрос и параметры</text>
+  </g>
+
+  <!-- CARD 2: LAYER 2 (LLM ORCHESTRATOR - GREEN) -->
+  <g class="font-main">
+    <!-- Clipped fill & header -->
+    <g clip-path="url(#clip-card-2)">
+      <rect x="176" y="400" width="736" height="196" fill="#FFFFFF"/>
+      <rect x="176" y="400" width="736" height="52" fill="#F0FDF4"/>
+      <line x1="176" y1="452" x2="912" y2="452" stroke="#DCFCE7" stroke-width="1.5"/>
+    </g>
+    <!-- Crisp outer border -->
+    <rect x="176" y="400" width="736" height="196" rx="12" fill="none" stroke="#86EFAC" stroke-width="2"/>
+
+    <!-- Left accent bar inside header -->
+    <rect x="196" y="414" width="4" height="24" rx="2" fill="#16A34A"/>
+    <!-- Flat CPU / text nodes icon -->
+    <g transform="translate(212, 416)" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="4" y="4" width="12" height="12" rx="2"/>
+      <line x1="7" y1="8" x2="13" y2="8"/>
+      <line x1="7" y1="12" x2="11" y2="12"/>
+      <line x1="8" y1="1" x2="8" y2="4"/>
+      <line x1="12" y1="1" x2="12" y2="4"/>
+      <line x1="8" y1="16" x2="8" y2="19"/>
+      <line x1="12" y1="16" x2="12" y2="19"/>
+      <line x1="1" y1="8" x2="4" y2="8"/>
+      <line x1="1" y1="12" x2="4" y2="12"/>
+      <line x1="16" y1="8" x2="19" y2="8"/>
+      <line x1="16" y1="12" x2="19" y2="12"/>
+    </g>
+    <!-- Card 2 Title -->
+    <text x="242" y="432" class="card-title" fill="#15803D">СЛОЙ 2: ТЕКСТОВЫЙ ОРКЕСТРАТОР (LLM)</text>
+
+    <!-- Tag pill -->
+    <rect x="200" y="466" width="250" height="28" rx="6" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1.2"/>
+    <text x="325" y="485" text-anchor="middle" class="tag-text" fill="#16A34A">Локальная / API языковая модель</text>
+
+    <!-- Bullets -->
+    <circle cx="206" cy="518" r="3.5" fill="#16A34A"/>
+    <text x="220" y="523" class="bullet-text">Анализ идеи и генерация сценария</text>
+
+    <circle cx="206" cy="546" r="3.5" fill="#16A34A"/>
+    <text x="220" y="551" class="bullet-text">Разбивка на сцены и кадры</text>
+
+    <circle cx="206" cy="574" r="3.5" fill="#16A34A"/>
+    <text x="220" y="579" class="bullet-text">Формирование промптов на английском языке</text>
+  </g>
+
+  <!-- ARROW 2 -> 3 -->
+  <g class="font-main">
+    <line x1="544" y1="596" x2="544" y2="652" stroke="#475569" stroke-width="2.2"/>
+    <polygon points="544,662 537.5,649 550.5,649" fill="#475569"/>
+    <!-- Label pill centered horizontally & vertically on arrow shaft (y=596..649, mid=622.5) -->
+    <rect x="428" y="609.5" width="232" height="26" rx="13" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.2"/>
+    <text x="544" y="627" text-anchor="middle" class="arrow-label">2. Технические промпты (EN)</text>
+  </g>
+
+  <!-- CARD 3: LAYER 3 (VIDEO GENERATOR - RED/CORAL) -->
+  <g class="font-main">
+    <!-- Clipped fill & header -->
+    <g clip-path="url(#clip-card-3)">
+      <rect x="176" y="662" width="736" height="196" fill="#FFFFFF"/>
+      <rect x="176" y="662" width="736" height="52" fill="#FEF2F2"/>
+      <line x1="176" y1="714" x2="912" y2="714" stroke="#FEE2E2" stroke-width="1.5"/>
+    </g>
+    <!-- Crisp outer border -->
+    <rect x="176" y="662" width="736" height="196" rx="12" fill="none" stroke="#FCA5A5" stroke-width="2"/>
+
+    <!-- Left accent bar inside header -->
+    <rect x="196" y="676" width="4" height="24" rx="2" fill="#DC2626"/>
+    <!-- Flat film/video icon -->
+    <g transform="translate(212, 678)" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="2" width="18" height="15" rx="2.5"/>
+      <polygon points="8,6.5 14,9.5 8,12.5" fill="#DC2626" stroke="none"/>
+    </g>
+    <!-- Card 3 Title -->
+    <text x="242" y="694" class="card-title" fill="#B91C1C">СЛОЙ 3: ГЕНЕРАТОР ВИДЕО (BACKEND)</text>
+
+    <!-- Tag pill -->
+    <rect x="200" y="728" width="280" height="28" rx="6" fill="#FEF2F2" stroke="#FECACA" stroke-width="1.2"/>
+    <text x="340" y="747" text-anchor="middle" class="tag-text" fill="#DC2626">Движок ComfyUI + RTX 4070 Ti (12 GB)</text>
+
+    <!-- Bullets -->
+    <circle cx="206" cy="780" r="3.5" fill="#DC2626"/>
+    <text x="220" y="785" class="bullet-text">Загрузка открытой видеомодели (Wan 2.2 / LTX-2 / HunyuanVideo)</text>
+
+    <circle cx="206" cy="808" r="3.5" fill="#DC2626"/>
+    <text x="220" y="813" class="bullet-text">Инференс, рендеринг кадров и сборка видео в MP4</text>
+
+    <circle cx="206" cy="836" r="3.5" fill="#DC2626"/>
+    <text x="220" y="841" class="bullet-text">Оптимизация видеопамяти (квантование FP8 / GGUF)</text>
+  </g>
+
+  <!-- ==================== BRACKET CONNECTOR (ALL 3 LAYERS -> DEPLOYMENT) ==================== -->
+  <g fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Clean right-side grouping bracket spanning Layers 1 to 3 -->
+    <path d="M 924 236 L 934 236 Q 942 236 942 244 L 942 752 Q 942 760 934 760 L 924 760"/>
+    <!-- Connector from midpoint of bracket to Deployment container -->
+    <line x1="942" y1="498" x2="968" y2="498" stroke-dasharray="4 3"/>
+    <polygon points="976,498 966,492.5 966,503.5" fill="#94A3B8" stroke="none"/>
+  </g>
+
+  <!-- ==================== 3. RIGHT PART: DEPLOYMENT CONTAINER ==================== -->
+  <g class="font-main">
+    <!-- Outer large frame -->
+    <rect x="976" y="138" width="568" height="720" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+
+    <!-- Container header -->
+    <text x="1260" y="176" text-anchor="middle" class="container-title">МОДЕЛИ РАЗВЁРТЫВАНИЯ</text>
+    <text x="1260" y="199" text-anchor="middle" class="container-subtitle">(ДВОЙНОЕ НАЗНАЧЕНИЕ)</text>
+    <line x1="1002" y1="218" x2="1518" y2="218" stroke="#CBD5E1" stroke-width="1.2"/>
+
+    <!-- BLOCK A: Self-hosted (Local) -->
+    <g clip-path="url(#clip-block-a)">
+      <rect x="1002" y="242" width="516" height="278" fill="#FFFFFF"/>
+      <rect x="1002" y="242" width="516" height="5" fill="#2563EB"/>
+    </g>
+    <rect x="1002" y="242" width="516" height="278" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+
+    <!-- PC Icon -->
+    <g transform="translate(1026, 267)" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="2" width="18" height="13" rx="2"/>
+      <line x1="7" y1="18" x2="13" y2="18"/>
+      <line x1="10" y1="15" x2="10" y2="18"/>
+    </g>
+    <text x="1058" y="283" class="variant-title">Вариант А: Self-hosted (Локальный)</text>
+    <line x1="1026" y1="304" x2="1494" y2="304" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <!-- Block A Bullets (well-spaced, exact prompt wording) -->
+    <circle cx="1032" cy="348" r="3.5" fill="#2563EB"/>
+    <text x="1046" y="353" class="variant-bullet">Все слои работают на домашнем ПК с мощным GPU</text>
+
+    <circle cx="1032" cy="404" r="3.5" fill="#2563EB"/>
+    <text x="1046" y="409" class="variant-bullet">Бесплатная генерация без подписок</text>
+
+    <circle cx="1032" cy="460" r="3.5" fill="#2563EB"/>
+    <text x="1046" y="465" class="variant-bullet">Полная автономность и независимость от санкций</text>
+
+    <!-- BLOCK B: SaaS (Client-Server) -->
+    <g clip-path="url(#clip-block-b)">
+      <rect x="1002" y="550" width="516" height="278" fill="#FFFFFF"/>
+      <rect x="1002" y="550" width="516" height="5" fill="#16A34A"/>
+    </g>
+    <rect x="1002" y="550" width="516" height="278" rx="10" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+
+    <!-- Server Icon -->
+    <g transform="translate(1026, 575)" fill="none" stroke="#16A34A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="16" height="6" rx="1.5"/>
+      <rect x="2" y="11" width="16" height="6" rx="1.5"/>
+      <circle cx="5.5" cy="5" r="0.7" fill="#16A34A"/>
+      <circle cx="5.5" cy="14" r="0.7" fill="#16A34A"/>
+    </g>
+    <text x="1058" y="591" class="variant-title">Вариант Б: SaaS (Клиент-серверный)</text>
+    <line x1="1026" y1="612" x2="1494" y2="612" stroke="#E2E8F0" stroke-width="1.2"/>
+
+    <!-- Block B Bullets (well-spaced, exact prompt wording) -->
+    <circle cx="1032" cy="650" r="3.5" fill="#16A34A"/>
+    <text x="1046" y="655" class="variant-bullet">Веб-интерфейс доступен с любого</text>
+    <text x="1046" y="677" class="variant-bullet">слабого ПК / телефона</text>
+
+    <circle cx="1032" cy="718" r="3.5" fill="#16A34A"/>
+    <text x="1046" y="723" class="variant-bullet">Вычисления на удалённом GPU-сервере</text>
+
+    <circle cx="1032" cy="768" r="3.5" fill="#16A34A"/>
+    <text x="1046" y="773" class="variant-bullet">Удобно для учебных классов и командной работы</text>
+  </g>
+</svg>
